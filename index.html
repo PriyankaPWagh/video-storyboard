@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Storyboard Template</title>
+   <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+
+
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📹 Video Storyboard</h1>
+            <p>Plan your video content with professional storyboarding</p>
+        </div>
+       
+        <div class="project-info">
+            <div class="info-field">
+                <label>Project Name</label>
+                <input type="text" placeholder="Enter project name..." id="projectName">
+            </div>
+            <div class="info-field">
+                <label>Client/Brand</label>
+                <input type="text" placeholder="Enter client name..." id="clientName">
+            </div>
+            <div class="info-field">
+                <label>Video Duration</label>
+                <input type="text" placeholder="e.g., 30 seconds" id="duration">
+            </div>
+            <div class="info-field">
+                <label>Created By</label>
+                <input type="text" placeholder="Your name..." id="createdBy">
+            </div>
+        </div>
+
+        <div class="storyboard-grid" id="storyboardGrid">
+            <!-- Frames will be dynamically added here -->
+        </div>
+
+        <button class="add-frame-btn" onclick="addFrame()">+ Add New Frame</button>
+
+        <div class="export-section">
+            <h3 style="margin-bottom: 20px; color: #374151;">Export Your Storyboard</h3>
+            <button  class="export-btn"onclick="exportFramesToPDF()">Export as PDF</button>
+            <button class="export-btn" onclick="exportToImage()">🖼️ Export as Images</button>
+            <button class="export-btn" onclick="saveTemplate()">💾 Save Template</button>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
